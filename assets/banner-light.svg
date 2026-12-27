@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">QB / banbanzhige</title>
+  <desc id="desc">Independent developer portfolio focused on local-first AI tools and desktop software.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFDFC"/>
+      <stop offset="55%" stop-color="#F4F8F5"/>
+      <stop offset="100%" stop-color="#EBF3EE"/>
+    </linearGradient>
+
+    <radialGradient id="glaze-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#196B67" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#4A9A92" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#196B67" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="grid-fade" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#8FA69E" fill-opacity="0.42"/>
+    </pattern>
+
+    <mask id="dot-mask">
+      <rect x="640" y="0" width="560" height="280" fill="url(#grid-fade)"/>
+    </mask>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Porcelain canvas -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg-light)"/>
+
+    <!-- Subtle top hairline glaze accent -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="#196B67" fill-opacity="0.18"/>
+
+    <!-- Soft celadon aura & architectural dot field on the right -->
+    <circle cx="972" cy="138" r="220" fill="url(#glaze-glow)"/>
+    <rect x="640" y="0" width="560" height="280" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
+
+    <!-- Minimalist geometric emblem (right side) -->
+    <g transform="translate(972, 122)" fill="none">
+      <!-- Outer faint dashed ring -->
+      <circle cx="0" cy="0" r="102" stroke="#196B67" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 7"/>
+      <!-- Mid solid hairline ring -->
+      <circle cx="0" cy="0" r="72" stroke="#196B67" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Offset overlapping celadon ripple -->
+      <circle cx="22" cy="-13" r="48" stroke="#196B67" stroke-opacity="0.26" stroke-width="1" fill="#196B67" fill-opacity="0.035"/>
+      <!-- Delicate axis lines -->
+      <line x1="-122" y1="0" x2="122" y2="0" stroke="#196B67" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="0" y1="-108" x2="0" y2="96" stroke="#196B67" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="-62" y1="62" x2="76" y2="-76" stroke="#196B67" stroke-opacity="0.16" stroke-width="1"/>
+      <!-- Quiet celadon nodes -->
+      <circle cx="0" cy="0" r="9.5" stroke="#196B67" stroke-opacity="0.45" stroke-width="1.2" fill="#F6FAF7"/>
+      <circle cx="0" cy="0" r="3.5" fill="#196B67"/>
+      <circle cx="50.9" cy="-50.9" r="3.5" fill="#196B67" fill-opacity="0.72"/>
+      <circle cx="-72" cy="0" r="2.8" fill="#4A9A92" fill-opacity="0.65"/>
+      <circle cx="70" cy="-13" r="2.5" fill="#196B67" fill-opacity="0.5"/>
+    </g>
+
+    <!-- Left typography block -->
+    <g>
+      <!-- Eyebrow -->
+      <rect x="64" y="48" width="22" height="2.2" rx="1.1" fill="#196B67"/>
+      <text x="96" y="53"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="11.5"
+        font-weight="600"
+        letter-spacing="2.2"
+        fill="#5B6E68">PORTFOLIO  ·  INDEPENDENT DEVELOPER</text>
+
+      <!-- Name & handle -->
+      <text x="62" y="114"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="48"
+        font-weight="700"
+        letter-spacing="-0.6"
+        fill="#1B2925">QB</text>
+      <text x="148" y="114"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="21"
+        font-weight="400"
+        letter-spacing="0.4"
+        fill="#6A7D77">/ banbanzhige</text>
+
+      <!-- Primary tagline -->
+      <text x="64" y="158"
+        font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="19.5"
+        font-weight="500"
+        letter-spacing="0.6"
+        fill="#2C3E39">为普通人打造开箱即用的本地工具与 AI 应用</text>
+
+      <!-- Secondary English line -->
+      <text x="64" y="186"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="13.5"
+        font-weight="400"
+        letter-spacing="0.2"
+        fill="#667A74">Local-first AI workflows, media utilities, and quiet desktop software.</text>
+
+      <!-- Minimalist tag pills -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3">
+        <rect x="64" y="212" width="96" height="26" rx="13" fill="#EDF5F2" stroke="#C9DCD5" stroke-width="1"/>
+        <text x="112" y="229" text-anchor="middle" fill="#196B67">Local-First</text>
+
+        <rect x="170" y="212" width="98" height="26" rx="13" fill="#EDF5F2" stroke="#C9DCD5" stroke-width="1"/>
+        <text x="219" y="229" text-anchor="middle" fill="#196B67">AI-Assisted</text>
+
+        <rect x="278" y="212" width="116" height="26" rx="13" fill="#EDF5F2" stroke="#C9DCD5" stroke-width="1"/>
+        <text x="336" y="229" text-anchor="middle" fill="#196B67">Out of the Box</text>
+      </g>
+    </g>
+
+    <!-- Quiet colophon -->
+    <text x="1142" y="246"
+      text-anchor="end"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="10"
+      letter-spacing="1.8"
+      fill="#7B8E88"
+      fill-opacity="0.78">QUIET TOOLS · REAL PROBLEMS</text>
+  </g>
+
+  <!-- Crisp outer hairline border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="none" stroke="#D3DFD8" stroke-width="1"/>
+</svg>
